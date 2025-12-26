@@ -1,0 +1,1 @@
+https://www.hackerrank.com/contests/soal-1-assignment-fe-x-be-x-md/challenges/kode-rahasia-divisi/leaderboard
